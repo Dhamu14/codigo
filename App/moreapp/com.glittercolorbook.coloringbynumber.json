@@ -1,0 +1,77 @@
+{
+	"MoreApps": [
+		{
+			"Name": "Voice Screen Lock",
+			"Package": "com.voicescreenlock.screenlockwithvoice.voicelock.screenlock",
+			"Logo": "https://play-lh.googleusercontent.com/8wm_hmpQrvyzukNEyKK2QOxw_ttRYUkzNwLFkXMogyhL7Z6Etm9l_2z8pXfKr1Lo7sVi=w240-h480-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Daily Horoscope in Hindi",
+			"Package": "com.astrology.rasifal",
+			"Logo": "https://play-lh.googleusercontent.com/LtjoLZwf9zfKmZOQMn3WBVasRAn-N1QhHAGAbcFQF_39P4VpnJ5Kk0Pal1hMs8ck72Y=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Number Locator: Caller ID",
+			"Package": "com.numberlocator.phonecallerid",
+			"Logo": "https://play-lh.googleusercontent.com/V1I7janM1xI55H7SNfYFUB0g4jFwp6c6zeRwJ5w6LFQo2OHwjba8BDAJfqRouUHleg=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Women Workout: Female Fitness",
+			"Package": "com.womenworkout.fitnessnweightloss",
+			"Logo": "https://play-lh.googleusercontent.com/6xVoXusON4w8jS3UVYYleiLvJBcWyg5E8fui8j9WJ4fYY3p92AeNzHtpLgh8N56u2qQ=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "MOBILE NUMBER LOCATOR TRACKER",
+			"Package": "com.location.livephone",
+			"Logo": "https://play-lh.googleusercontent.com/FKRh-2mknjnlr5_vD99v2N3lTF-iWXcF1IZ48Sw6TJSWkoOyQsPxzcb9p9cA1FH3oKM=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Photo Caller Screen Dialer",
+			"Package": "com.phonecall.phonedialer",
+			"Logo": "https://play-lh.googleusercontent.com/K9DzxmiTa3MnXOLEizKc9BVBD6brGQ36p8OwYIjf9hieiKjPyPIODEes4EPTbIoFtIc=s180",
+			"IsSpecial": false
+		},
+		
+		{
+			"Name": "Cam Scanner Document TO PDF",
+			"Package": "com.docs.scanner",
+			"Logo": "https://play-lh.googleusercontent.com/44EJIB-5ExzthihCxuSY517dAfsnM65tKBtm5MhGpxfTogd02UGxTfuzIt9pLpNegRo=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "GB Version 22.0",
+			"Package": "com.gblatest.whtasversion",
+			"Logo": "https://play-lh.googleusercontent.com/nvzGop33hdRyUBVyhc_zYiOT_17CLnDMPlnVgIUxN7wp0FP91jgNjUFAD16JfpYNzV3S=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Kids Workout",
+			"Package": "com.homeworkout.weightlose",
+			"Logo": "https://play-lh.googleusercontent.com/SAnktZJ-ulygDXOCsiEtpv9z3u0EhIVmpM50RLyyBcRBZoZDknVTPyvM8rFBDP75NYuy=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "General Knowledge Maths Quize",
+			"Package": "com.mathquiz.mathimprove",
+			"Logo": "https://play-lh.googleusercontent.com/9irF8qQ9aqLppVSzyn-Dc07j7detUY_HY-ZJhTzbam7tj9-e77db5yFJPN2UsT1fhrKO=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "True ID Caller Location",
+			"Package": "com.mobile.locator",
+			"Logo": "https://play-lh.googleusercontent.com/SooBd1pK5h62pY1UoV473QKq4bLTPbossR6Xw-zEFjglN0Cbk80zDM2esM8AtpkpDEg=s180",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Voice Translator All Language",
+			"Package": "com.translator.alllanguage",
+			"Logo": "https://play-lh.googleusercontent.com/lG5iuiOJ2ulqBtRC0Pht7HuzH6x54zO3Em3XM-Z_926Z7xVC1EgDmLt_YMspP9MHR8E=s180",
+			"IsSpecial": false
+		}
+	]
+}

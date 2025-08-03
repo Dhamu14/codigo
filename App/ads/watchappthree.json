@@ -1,0 +1,29 @@
+{
+   
+    "click": "1",
+    "back": "100",
+    
+    "fb_natban": "0",
+    "fb_int": "0",
+    "fb_intscnd": "0",
+    "fb_nat": "0",
+    "fb_rew": "5",
+    
+    "on_allint_hundred_seventy": "1",
+    "bigon_native": "1",
+    "smallon_native": "1",
+    "nat_pre_post": "1",
+       
+    "on_qureka_nat_ban": "1",
+    "on_qureka_logo": "1",
+    "on_qureka_max_int": "1",
+    "close_qureka": "1",
+    "direct_total": "20000000",
+    "qureka_link": "http://1234.set.qureka.com",
+    
+    "on_otheractivity": "1",
+    
+    "rate_on": "1",
+    "rate_points": "20000"
+    
+}

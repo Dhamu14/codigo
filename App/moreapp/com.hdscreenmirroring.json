@@ -1,0 +1,59 @@
+{
+	"MoreApps": [
+		
+		{
+			"Name": "Live GPS Tracker",
+			"Package": "com.mobilelocation.mobiletracker",
+			"Logo": "https://play-lh.googleusercontent.com/5BqeYnEkGQ8ZoopOXXbc7Ol-3hFzteOYYwnRWD6v2OEf555EQG37-tK3UBQXkkVg8Xg1=s180-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name": "True ID Caller Location",
+			"Package": "com.mobile.locator",
+			"Logo": "https://play-lh.googleusercontent.com/SooBd1pK5h62pY1UoV473QKq4bLTPbossR6Xw-zEFjglN0Cbk80zDM2esM8AtpkpDEg=s180-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Voice Translator All Language",
+			"Package": "com.translator.alllanguage",
+			"Logo": "https://play-lh.googleusercontent.com/lG5iuiOJ2ulqBtRC0Pht7HuzH6x54zO3Em3XM-Z_926Z7xVC1EgDmLt_YMspP9MHR8E=s180-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name":"All Video Downloader",
+			"Package":"all.photovideo.download",
+			"Logo":"https://play-lh.googleusercontent.com/7lh2qExuj6MAwoH5uXiyB67qZmF18iMjffCw1_2jLoQhsLPtCeYgglKHcpjfCQvC8Q=s180-rw",
+			"IsSpecial":false
+		},
+		{
+			"Name": "GB Version 22.0",
+			"Package": "com.gblatest.whtasversion",
+			"Logo": "https://play-lh.googleusercontent.com/nvzGop33hdRyUBVyhc_zYiOT_17CLnDMPlnVgIUxN7wp0FP91jgNjUFAD16JfpYNzV3S=s180-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name": "HD Video Screen Mirroring",
+			"Package": "com.hdscreencast",
+			"Logo": "https://play-lh.googleusercontent.com/D9CMp7WWLIyodb_kw3_G2AcjpPLRwP5N-EtN58gwQVsuzBigjPwmaNsUaprG-R3-Xw=s180-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Phone Master - Speed Booster",
+			"Package": "com.phonebooster.speedupmyphone",
+			"Logo": "https://play-lh.googleusercontent.com/v_RoFawqymTYkQ3fM0MdZhFXe5dpiPP4k2VvpbBrjHAEVnPvqufAuYz7_YnxLL8YutA=s180-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name": "Cam Scanner Document TO PDF",
+			"Package": "com.docs.scanner",
+			"Logo": "https://play-lh.googleusercontent.com/44EJIB-5ExzthihCxuSY517dAfsnM65tKBtm5MhGpxfTogd02UGxTfuzIt9pLpNegRo=s180-rw",
+			"IsSpecial": false
+		},
+		{
+			"Name": "MOBILE NUMBER LOCATOR TRACKER",
+			"Package": "com.location.livephone",
+			"Logo": "https://play-lh.googleusercontent.com/FKRh-2mknjnlr5_vD99v2N3lTF-iWXcF1IZ48Sw6TJSWkoOyQsPxzcb9p9cA1FH3oKM=s180-rw",
+			"IsSpecial": false
+		}
+	]
+}

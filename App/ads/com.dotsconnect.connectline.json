@@ -1,0 +1,30 @@
+{
+	"status": "1",
+	"message": "Success!",
+	"ads": {
+		"g_app_id": "111",
+		"ads_status": "2",
+		"banner": "111",
+		"interstrial": "111",
+		"fb_banner": "YOUR_PLACEMENT_ID",
+		"fb_interstrial": "YOUR_PLACEMENT_ID",
+		"gl_native_key": "111",
+		"native": "YOUR_PLACEMENT_ID",
+		"unity_id": "123",
+		"version": "1.0",
+		"start_app": "123",
+		"open_ads": "111",
+		"more_app_id": "461",
+		"firebase_key": "android.test.purchased",
+		"quereka_url": "",
+		"quereka_status": "0",
+		
+		"click": "2",
+		"back": "0",
+		"extrapage": "1",
+		"vlink": "https://d2isj403unfbyl.cloudfront.net",
+		"vid": "Bss_superfastvpn",
+		"vpn_btn": "0",
+		"no_vpn": "1"
+	}
+}

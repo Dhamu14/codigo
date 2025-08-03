@@ -1,0 +1,40 @@
+{
+	"status": "1",
+	"message": "Success!",
+	"ads": {
+		"g_app_id": "ca-app-pub-3940256099942544~3347511713",
+		"ads_status": "0",
+		"banner": "1ca-app-pub-3940256099942544/6300978111",
+		"interstrial": "/22837110891/com.allvideo.vpnvideodownload_Intertitial",
+		"fb_banner": "xxx384660970532682_385116810487098",
+		"fb_interstrial": "xxx384660970532682_432823202383125",
+		"gl_native_key": "/22837110891/com.allvideo.vpnvideodownload_Native",
+		"native": "xxx384660970532682_385117027153743",
+		"fb_nativebanner":"xxx384660970532682_385117143820398",
+		"unity_id": "123",
+		"version": "1.0",
+		"start_app": "123",
+		"open_ads": "/22837110891/com.allvideo.vpnvideodownload_AppOpen",
+		"more_app_id": "461",
+		"firebase_key": "android.test.purchased",
+		"quereka_url": "https://948.win.qureka.com",
+		"quereka_status": "1",
+		
+		"click": "1",
+		"back": "0",
+		"extrapage": "1",
+		"vlink": "https://d2isj403unfbyl.cloudfront.net",
+		"vid": "Bss_superfastvpn",
+		"vcountry": "us",
+		"vpn_btn": "1",
+		"no_vpn": "1",
+		
+		"vlink": "https://d1ex46a0eaqlz9.cloudfront.net/",
+		"vid": "touchvpn",
+		"vcountry": [
+			"ca",
+			"sg",
+			"us"
+		]
+	}
+}

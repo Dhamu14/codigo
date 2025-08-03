@@ -1,0 +1,33 @@
+{
+   "ads_mode":"0",
+   "click": "1",
+   "qurekaclick": "1",
+   "clickback": "1",
+   "isBackInter":"0",
+
+    "ad_banner": "1",
+    "ad_native": "1",
+    "ad_native_med": "1",
+    "ad_inter": "1",
+    "ad_inter_back": "1",
+    "appopen": "1",
+	"admobads_mode":"2",
+  
+    "fb_banner": "1",
+    "fb_native_banner": "1",
+    "fb_native": "1",
+    "fb_inter": "1",
+    "fb_inter_back": "1",
+  
+    "ad_bannermax": "1",
+    "maxint": "1",
+    "maxint_back": "1",
+    "maxnat": "1",
+    "maxnatsmall": "1",
+    
+    "qureka": "off",
+    "qureka_back": "off",
+    "adsurl": "1",
+    "adsurl_back": "1"
+
+}

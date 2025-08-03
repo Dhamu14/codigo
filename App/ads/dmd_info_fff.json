@@ -1,0 +1,29 @@
+{
+	
+   "ads_mode":"1",
+   "click": "1",
+   "clickback": "2",
+   "isBackInter":"0",
+
+    "adsurl": "https://572.live.qureka.com/intro/question",
+    "adsurl_back": "1",
+	"qureka_nat_on": "on",
+	
+	"vidlink": "off",
+	"vid_one": "1",
+	"vid_two": "1",
+	"vid_three": "1",
+	"vid_four": "1",
+	"vid_five": "1",
+	"vid_six": "1",
+	"vid_seven": "1",
+	"vid_eight": "1",
+	"vid_nine": "1",
+	"vid_ten": "1",
+	
+	"other_act": "on",
+	
+	"policy": "https://play.google.com/about/play-terms/index.html"
+
+
+}

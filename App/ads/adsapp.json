@@ -1,0 +1,12 @@
+{
+  "com.example.adsdemoapp": [
+    {
+      "show_ads": "1",
+	  "forw_ad": "1",
+      "admob_i": "/6499/example/interstitial",
+      "admob_b": "/6499/example/banner",
+      "admob_n": "/6499/example/native",
+      "admob_ao": "/6499/example/app-open"
+    }
+  ]
+}

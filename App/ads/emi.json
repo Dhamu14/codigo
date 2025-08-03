@@ -1,0 +1,26 @@
+{
+  "com.emicalculator.loancalculatorcashemi": [
+    {
+      "show_ads": "1",
+	  "forw_ad": "1",
+      "splesh_ads": "1",
+      "fb_b": "1",
+      "fb_i": "1",
+      "fb_is": "1",
+      "fb_n": "1",
+      "fb_ns": "1",
+      "fb_mr": "1",
+      "fb_rew": "1",
+      "admob_i": "1",
+      "admob_b": "1",
+      "admob_n": "1",
+      "admob_ao": "1",
+	  "max_int": "1",
+      "max_nat": "1",
+      "max_natban": "1",
+	  "max_ban": "1",
+	  "game_ads": "https://1187.set.qureka.com/intro/question"
+    }
+  ]
+}
+

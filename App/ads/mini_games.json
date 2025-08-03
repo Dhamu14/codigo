@@ -1,0 +1,54 @@
+{
+  
+   "ads_mode":"0",
+   "click": "1",
+   "qurekaclick": "1",
+   "clickback": "1",
+   "isBackInter":"0",
+
+    "ad_banner": "1",
+    "ad_native": "1",
+    "ad_native_med": "1",
+    "ad_inter": "1",
+    "ad_inter_back": "1",
+    "appopen": "1",
+	"admobads_mode":"0",
+  
+    "fb_banner": "1",
+    "fb_native_banner": "1",
+    "fb_native": "1",
+    "fb_inter": "1",
+    "fb_inter_back": "1",
+  
+  
+    "qureka": "on",
+    "qureka_back": "off",
+    "adsurl": "https://gamingangs.com/",
+	"qureka_nat_on": "on",
+	
+	"vidlink": "off",
+	"vid_one": "1",
+	"vid_two": "1",
+	"vid_three": "1",
+	"vid_four": "1",
+	"vid_five": "1",
+	"vid_six": "1",
+	"vid_seven": "1",
+	"vid_eight": "1",
+	"vid_nine": "1",
+	"vid_ten": "1",
+	   
+	"fbsdkid": "1",
+    "fbsdktoken": "1",
+	
+	
+	"img_one": "https://live.gamingangs.com/image/g1.png, https://live.gamingangs.com/image/g2.png, https://live.gamingangs.com/image/g3.png",
+	
+	
+	"game_one": "https://gamingangs.com/Game/Ropebowling.html, https://gamingangs.com/Game/TailSwing.html, https://gamingangs.com/Game/AntiVirus.html",
+
+	
+	"policy": "https://play.google.com/about/play-terms/index.html",
+	"feedback": "0"
+
+}

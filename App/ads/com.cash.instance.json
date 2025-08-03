@@ -1,0 +1,31 @@
+{
+	"status": "1",
+	"message": "Success!",
+	"ads": {
+		"g_app_id": "ca-app-pub-1736206676052205~6290696433",
+		"ads_status": "0",
+		"banner": "1ca-app-pub-3940256099942544/6300978111",
+		"interstrial": "1ca-app-pub-3940256099942544/1033173712",
+		"fb_banner": "1YOUR_PLACEMENT_ID",
+		"fb_interstrial": "aaaa370243781978051_375032891499140",
+		"fb_interstrial_1": "546655665",
+		"gl_native_key": "1ca-app-pub-3940256099942544/2247696110",
+		"native": "aaaa370243781978051_391957523140010",
+		"unity_id": "123",
+		"version": "1.0",
+		"start_app": "123",
+		"open_ads": "aca-app-pub-1736206676052205/9645533805",
+		"more_app_id": "461",
+		"firebase_key": "android.test.purchased",
+		"quereka_url": "https://948.win.qureka.com",
+		"quereka_status": "0",
+		
+		"click": "200",
+		"back": "0",
+		"extrapage": "1",
+		"vlink": "https://d2isj403unfbyl.cloudfront.net",
+		"vid": "Bss_superfastvpn",
+		"vpn_btn": "0",
+		"no_vpn": "1"
+	}
+}

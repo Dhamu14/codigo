@@ -1,0 +1,49 @@
+{
+     
+   
+   "ads_mode":"1",
+   "click": "1",
+   "qurekaclick": "1",
+   "clickback": "1",
+   "isBackInter":"1",
+
+
+    "qureka": "on",
+    "adsurl": "https://games.49ersgames.com/main.html",
+	"qureka_back": "on",
+	"adsurl_back": "https://games.49ersgames.com/main.html",
+  
+	
+	
+	"vidlink": "off",
+	"vid_one": "https://games.49ersgames.com",
+	"vid_two": "https://games.49ersgames.com/main.html",
+	"vid_three": "https://games.49ersgames.com/main.html",
+	"vid_four": "https://games.49ersgames.com/main.html",
+	"vid_five": "https://games.49ersgames.com/main.html",
+	"vid_six": "https://games.49ersgames.com/main.html",
+	"vid_seven": "https://games.49ersgames.com/main.html",
+	"vid_eight": "https://games.49ersgames.com/main.html",
+	"vid_nine": "https://games.49ersgames.com/main.html",
+	"vid_ten": "https://games.49ersgames.com/main.html",
+	
+	 
+	
+	
+    "ad_native": "1",
+    "ad_native_med": "1",
+    "ad_inter": "1",
+    "ad_inter_back": "1",
+    "appopen": "1",
+	
+  
+    "fb_native_banner": "1",
+    "fb_native": "1",
+    "fb_inter": "1",
+    "fb_inter_back": "1",
+		
+	
+	
+	"policy": "https://dabhitechno.blogspot.com/2024/03/dabhi-techno.html"
+
+}

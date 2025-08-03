@@ -1,0 +1,51 @@
+{
+  
+   "ads_mode":"1",
+   "click": "1",
+   "qurekaclick": "1",
+   "clickback": "2",
+   "isBackInter":"0",
+
+    "ad_banner": "1",
+    "ad_native": "1",
+    "ad_native_med": "1",
+    "ad_inter": "1",
+    "ad_inter_back": "1",
+    "appopen": "1",
+	"admobads_mode":"1",
+  
+    "fb_banner": "1624755521730916_1624758198397315",
+    "fb_native_banner": "1",
+    "fb_native": "1624755521730916_1624758911730577",
+    "fb_inter": "1624755521730916_1624758598397275",
+    "fb_inter_back": "1624755521730916_1628072868065848",
+  
+  
+    "qureka": "on",
+    "qureka_back": "off",
+    "adsurl": "https://live.gamingangs.com/",
+	"qureka_nat_on": "off",
+	
+	"vidlink": "off",
+	"vid_one": "1",
+	"vid_two": "1",
+	"vid_three": "1",
+	"vid_four": "1",
+	"vid_five": "1",
+	"vid_six": "1",
+	"vid_seven": "1",
+	"vid_eight": "1",
+	"vid_nine": "1",
+	"vid_ten": "1",
+	   
+	"fbsdkid": "1630392927820076",
+    "fbsdktoken": "6c0a2c4e7cd332fa6b17e1a7e8b90aed",
+	
+	"game_one": "https://gamingangs.com/Game/Ropebowling.html",
+	"game_two": "https://gamingangs.com/Game/TailSwing.html",
+	"game_three": "https://gamingangs.com/Game/AntiVirus.html",
+	
+	"policy": "https://dabhitechno.blogspot.com/2024/03/dabhi-techno.html",
+	"feedback": "0"
+
+}

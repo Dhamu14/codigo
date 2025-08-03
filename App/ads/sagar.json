@@ -1,0 +1,36 @@
+{
+   
+    "click": "1",
+    "click_back": "1",
+	
+    "ad_banner": "1ca-app-pub-3940256099942544/6300978111",
+    "ad_native": "1/6499/example/native",
+    "appopen": "1/6499/example/app-open",
+    "ad_inter": "1/6499/example/interstitial",
+	
+	"fb_int": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID1",
+	"qureka_on": "0",
+    
+    "bigon_native": "1",
+    "smallon_native": "1",
+    
+    "banner_large": "0",
+    
+    "update_link": "photo.video.download",
+    "update_on": "0",
+    
+    "on_other": "1",
+    "back": "1",
+    "maxban": "1",
+    "maxint": "2",
+    "maxnat": "3",
+    "on_mrec_native": "2",
+    "maxmrec": "1",
+    
+  
+    "unitysdk": "4736363",
+	
+	"fbnatban": "3",
+	"fbnat": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID1",
+	"fb_first":"1"
+}

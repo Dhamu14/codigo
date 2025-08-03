@@ -1,0 +1,49 @@
+{
+     
+   
+   "ads_mode":"0",
+   "click": "1",
+   "qurekaclick": "3",
+   "clickback": "1",
+   "isBackInter":"0",
+
+
+    "qureka": "on",
+    "adsurl": "https://new.49ersgames.com",
+	"qureka_back": "on",
+	"adsurl_back": "https://new.49ersgames.com",
+  
+	
+	
+	"vidlink": "off",
+	"vid_one": "https://new.49ersgames.com",
+	"vid_two": "https://777.49ersgames.com/pages/video.html",
+	"vid_three": "https://games.49ersgames.com/test",
+	"vid_four": "https://new.49ersgames.com",
+	"vid_five": "https://777.49ersgames.com/pages/video.html",
+	"vid_six": "https://games.49ersgames.com/test",
+	"vid_seven": "https://new.49ersgames.com",
+	"vid_eight": "https://777.49ersgames.com/pages/video.html",
+	"vid_nine": "https://games.49ersgames.com/test",
+	"vid_ten": "https://new.49ersgames.com",
+	
+	 
+	
+	
+    "ad_native": "/21753324030,22856373351/all.video.downloader.hdsaver.player_Native",
+    "ad_native_med": "1/21753324030,22856373351/all.video.downloader.hdsaver.player_Native",
+    "ad_inter": "/21753324030,22856373351/all.video.downloader.hdsaver.player_Interstitial",
+    "ad_inter_back": "/21753324030,22856373351/all.video.downloader.hdsaver.player_Interstitial",
+    "appopen": "1/21753324030,22856373351/all.video.downloader.hdsaver.player_AppOpen",
+	
+  
+    "fb_native_banner": "1026284342361548_1026286285694687",
+    "fb_native": "1026284342361548_1026286132361369",
+    "fb_inter": "1026284342361548_1026285995694716",
+    "fb_inter_back": "1",
+		
+	
+	
+	"policy": "https://dabhitechno.blogspot.com/2024/03/dabhi-techno.html"
+
+}

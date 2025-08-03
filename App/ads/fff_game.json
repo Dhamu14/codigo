@@ -1,0 +1,54 @@
+{
+  
+   "ads_mode":"0",
+   "click": "20",
+   "qurekaclick": "1",
+   "clickback": "2",
+   "isBackInter":"0",
+
+    "ad_banner": "1",
+    "ad_native": "1",
+    "ad_native_med": "1",
+    "ad_inter": "1",
+    "ad_inter_back": "1",
+    "appopen": "1",
+	"admobads_mode":"1",
+  
+    "fb_banner": "1",
+    "fb_native_banner": "1",
+    "fb_native": "1",
+    "fb_inter": "1",
+    "fb_inter_back": "1",
+  
+  
+    "qureka": "onn",
+    "qureka_back": "onn",
+    "adsurl": "1",
+	"qureka_nat_on": "off",
+	
+	"vidlink": "off",
+	"vid_one": "1",
+	"vid_two": "1",
+	"vid_three": "1",
+	"vid_four": "1",
+	"vid_five": "1",
+	"vid_six": "1",
+	"vid_seven": "1",
+	"vid_eight": "1",
+	"vid_nine": "1",
+	"vid_ten": "1",
+	   
+	"fbsdkid": "1630392927820076",
+    "fbsdktoken": "6c0a2c4e7cd332fa6b17e1a7e8b90aed",
+	
+	
+	"img_one": "https://live.gamingangs.com/image/zombie_attack.png, https://live.gamingangs.com/image/pop_it.png, https://live.gamingangs.com/image/nuts_bolts.png, https://live.gamingangs.com/image/g0.png, https://live.gamingangs.com/image/car_parking.png, https://live.gamingangs.com/image/nuts_sort.png, https://live.gamingangs.com/image/cycle_sprint.png, https://live.gamingangs.com/image/tractor_mania.png, https://live.gamingangs.com/image/virus_crasher.png, https://live.gamingangs.com/image/zombie_hunter.png, https://live.gamingangs.com/image/number_snake.png, https://live.gamingangs.com/image/table_tennis.png, https://live.gamingangs.com/image/car_rush.png, https://live.gamingangs.com/image/pool_ball.png, https://live.gamingangs.com/image/air_warfare.png, https://live.gamingangs.com/image/monster_truck.png, https://live.gamingangs.com/image/grab_pack.png, https://live.gamingangs.com/image/archery_king.png, https://live.gamingangs.com/image/rabbit_samurai.png, https://live.gamingangs.com/image/g1.png, https://live.gamingangs.com/image/g2.png, https://live.gamingangs.com/image/g3.png, https://live.gamingangs.com/image/halloween_chain.png",
+	
+	
+	"game_one": "https://gamesatme.com/Games/G12.html, https://tinyurl.com/fwyv3rdz, https://plays.org/game/nuts-and-bolts-screw-puzzle, https://gamingangs.com/Game/BasketballStars.html, https://game.playzila.com/Pedro's%20Parking%20Puzzle_new/index.html, https://gamesatme.com/Games/G6.html, https://gamesatme.com/Games/G26.html, https://previews.customer.envatousercontent.com/files/410794011/index.html, https://previews.customer.envatousercontent.com/files/365598162/index.html, https://quokkka.app/play/zombiehunter/index.html, https://samplegames.link/construct/number_snake, https://game.playzila.com/pingpong_New/index.html, https://gamingangs.com/Game/CarRush.html, https://previews.customer.envatousercontent.com/files/362300901/index.html, https://previews.customer.envatousercontent.com/files/362282942/index.html, https://game.playzila.com/moster_truck/index.html, https://game.playzila.com/grab_pack_game_new/index.html, https://game.playzila.com/Archery_Adventure-new/index.html, https://gamingangs.com/Game/Rabbit%20Samurai.html, https://gamingangs.com/Game/Ropebowling.html, https://gamingangs.com/Game/TailSwing.html, https://gamingangs.com/Game/AntiVirus.html, https://showcase.codethislab.com/games/halloween_chain",
+
+	
+	"policy": "https://dabhitechno.blogspot.com/2024/03/dabhi-techno.html",
+	"feedback": "0"
+
+}

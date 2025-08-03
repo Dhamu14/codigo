@@ -1,0 +1,21 @@
+{
+	"status": "1",
+	"message": "Success!",
+	"ads": {
+		"g_app_id": "1ca-app-pub-7557706409539485~3734093233",
+		"ads_status": "0",
+		"banner": "1/21952429235,22655905145/TTS_MOHAN_CALLERIDNUMBERLOCATION_TOP_AD",
+		"interstrial": "1/21952429235,22655905145/TTS_MOHAN_CALLERIDNUMBERLOCATION_INTERSTITIAL",
+		"fb_banner": "YOUR_PLACEMENT_ID",
+		"fb_interstrial": "YOUR_PLACEMENT_ID",
+		"gl_native_key": "1/21952429235,22655905145/TTS_MOHAN_CALLERIDNUMBERLOCATION_NATIVE_AD",
+		"native": "YOUR_PLACEMENT_ID",
+		"unity_id": "123",
+		"version": "1.0",
+		"start_app": "123",
+		"open_ads": "1/21952429235,22655905145/TTS_MOHAN_CALLERIDNUMBERLOCATION_OPEN_AD",
+		"more_app_id": "461",
+		"firebase_key": "android.test.purchased",
+		"quereka_url": "https://948.win.predchamp.com"
+	}
+}

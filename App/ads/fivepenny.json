@@ -1,0 +1,41 @@
+{
+   
+    "click": "2",
+    "back": "50",
+    
+    
+    "ad_banner": "1ca-app-pub-3940256099942544/6300978111",
+    "ad_native": "ca-app-pub-3940256099942544/2247696110",
+    "appopen": "ca-app-pub-3940256099942544/3419835294",
+    "ad_inter": "ca-app-pub-3940256099942544/1033173712",
+    "ad_interscnd": "1ca-app-pub-3940256099942544/1033173712",
+    "ad_natban": "1ca-app-pub-3940256099942544/2247696110",
+    
+ 
+    
+    "bigon_native": "1",
+    "smallon_native": "1",
+    "on_allint": "1",
+    
+ 
+    
+    "on_qureka": "1",
+    "qureka_link": "http://1156.go.qureka.com/",
+    
+    "on_actionbar": "0",
+    "on_otheractivity": "0",
+    
+    "banner_large": "2",
+    
+    "update_link": "ads",
+    "update_on": "0",
+    
+    "on_maxban": "0",
+    "maxban": "1",
+    "maxint": "---ac93443d63535d7c",
+    "maxnat": "3",
+    
+    "fb_natban": "aaaa370243781978051_391957523140010",
+    "fb_int": "1",
+    "fb_nat": "aa370243781978051_391957523140010"
+}

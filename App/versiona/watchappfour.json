@@ -1,0 +1,51 @@
+{
+   
+   
+    "forward": "1",
+    "backward": "100",
+    
+    
+    
+    "admob_int": "1",
+    "admob_intwo": "2",
+    "admob_native": "3",
+    "admob_natban": "1",
+    "admob_appopen": "5",
+    
+    "facebook_int": "1VID_HD_9_16_39S_APP_INSTALL#YOUR_PLACEMENT_ID",
+    "facebook_intwo": "1VID_HD_9_16_39S_APP_INSTALL#YOUR_PLACEMENT_ID",
+    "facebook_native": "1VID_HD_9_16_39S_APP_INSTALL#YOUR_PLACEMENT_ID",
+    "facebook_natban": "1VID_HD_9_16_39S_APP_INSTALL#YOUR_PLACEMENT_ID",
+    "facebook_rew": "1VID_HD_9_16_39S_APP_INSTALL#YOUR_PLACEMENT_ID",
+    
+    "on_intad": "1",
+    "on_native": "1",
+    "on_natban": "1",
+    "pre_post": "1",
+    "on_shimmer": "0",
+    
+	"on_qatom_logo": "1",
+    "on_qatom_nat_ban": "1",
+    "on_qatom_max_int": "1",
+    "on_qatom_close": "0",
+    "qatom_direct_total": "100",
+	"on_qatom_double": "0",
+    "qatom_link_one": "http://916.game.qureka.com",
+    "qatom_link_two": "http://916.game.qureka.com",
+	
+       
+    "on_allactivity": "1",
+	
+    
+    "on_rater": "0",
+    "rating_point": "1",
+	
+    
+    "onesignal_id": "123",
+	
+    
+	"on_updater": "0",
+    "updater_package": "ads"
+    
+    
+}

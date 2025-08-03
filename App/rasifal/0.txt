@@ -1,0 +1,70 @@
+{
+  "data": [
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">01/08/2021</font>",
+      "text": "<font color=\"#6F0C6C\">रविवार</font>",
+      "img": ""
+    },
+    {
+      "dsts": 2,
+      "title": "http://livehoroscope.looops.co.in/StarRating?star=&color=6F0C6C",
+      "text": "0.25",
+      "img": ""
+    },
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">भाग्यांक:</font>",
+      "text": "<font color=\"#6F0C6C\"> 7</font>",
+      "img": ""
+    },
+	{
+      "dsts": 1,
+      "title": "https://google.co.in/",
+      "text": "0.75",
+      "img": "https://cdn.pixabay.com/photo/2015/04/19/08/32/marguerite-729510__340.jpg"
+    },
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">पॉजिटिव</font>",
+      "text": " आज परिवारजनों के साथ हास-परिहास तथा मनोरंजन में खुशनुमा दिन व्यतीत होगा।<br/> पिछले कुछ समय से चल रहे तनाव से भी राहत मिलेगी।<br/> संतान के कैरियर संबंधी कोई सूचना भी मिलेगी।<br/> कोई भी महत्वपूर्ण निर्णय लेते समय पारिवारिक सदस्यों की सलाह अवश्य लें।<br/> ",
+      "img": "http://horoscope.looops.co.in/data/images/positive.jpg"
+    },
+	{
+      "dsts": 1,
+      "title": "",
+      "text": "0.5",
+      "img": "https://cdn.pixabay.com/photo/2018/10/30/16/06/water-lily-3784022__480.jpg"
+    },
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">नेगेटिव</font>",
+      "text": " किसी भी तरह के गैरकानूनी कार्यो में दिलचस्पी ना लें।<br/> अन्यथा बेवजह आप फंस सकते हैं या कोई इल्जाम लग सकता है।<br/> संतान की गतिविधियों पर पूरी नजर रखें।<br/> इस समय उन्हें उचित मार्गदर्शन की भी जरूरत है।<br/> ",
+      "img": "http://horoscope.looops.co.in/data/images/negative.jpg"
+    },
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">क्या करें और क्या नहीं</font>",
+      "text": " पति-पत्नी का आपसी सामंजस्य घर की व्यवस्था को बेहतरीन बनाकर रखेगा।<br/> आपसी संबंधों में भी मधुरता रहेगी।<br/> ",
+      "img": "http://horoscope.looops.co.in/data/images/todo.jpg"
+    },
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">करियर</font>",
+      "text": " व्यवसायिक गतिविधियों में घर के बड़े और अनुभवी लोगों की सलाह जरूर लें।<br/> निश्चित ही आपको उचित मार्गदर्शन मिलेगा।<br/> किसी नए काम को शुरू करने के लिए ग्रह स्थिति अभी पक्ष में नहीं है।<br/> नौकरीपेशा लोगों की ऑफिस की कार्यप्रणाली में सकारात्मक परिवर्तन आएगा।<br/> ",
+      "img": "http://horoscope.looops.co.in/data/images/cariar.jpg"
+    },
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">लव</font>",
+      "text": " पति-पत्नी का आपसी सामंजस्य घर की व्यवस्था को बेहतरीन बनाकर रखेगा।<br/> आपसी संबंधों में भी मधुरता रहेगी।<br/> ",
+      "img": "http://horoscope.looops.co.in/data/images/love.jpg"
+    },
+    {
+      "dsts": 0,
+      "title": "<font color=\"#6F0C6C\">हेल्थ</font>",
+      "text": " नकारात्मक विचारों को हावी ना होने दें।<br/> कुछ समय प्रकृति के सानिध्य में भी जरूर व्यतीत करें।<br/> ",
+      "img": "http://horoscope.looops.co.in/data/images/helth.jpg"
+    }
+  ]
+}

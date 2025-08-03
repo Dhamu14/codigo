@@ -1,0 +1,40 @@
+{
+	"vpnlist": [
+		{
+			"name": "us",
+			"server_name": "server file in string",
+			"user_name": "user name",
+			"password": "password"
+		},
+		{
+			"name": "us",
+			"server_name": "server file in string",
+			"user_name": "user name",
+			"password": "password"
+		},
+		{
+			"name": "us",
+			"server_name": "server file in string",
+			"user_name": "user name",
+			"password": "password"
+		},
+		{
+			"name": "us",
+			"server_name": "server file in string",
+			"user_name": "user name",
+			"password": "password"
+		},
+		{
+			"name": "us",
+			"server_name": "server file in string",
+			"user_name": "user name",
+			"password": "password"
+		},
+		{
+			"name": "us",
+			"server_name": "server file in string",
+			"user_name": "user name",
+			"password": "password"
+		}
+	]
+}

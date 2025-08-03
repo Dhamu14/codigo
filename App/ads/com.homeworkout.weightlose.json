@@ -1,0 +1,21 @@
+{
+	"status": "1",
+	"message": "Success!",
+	"ads": {
+		"g_app_id": "",
+		"ads_status": "0",
+		"banner": "/21753324030,22722602880/com.homeworkout.weightlose_Banner",
+		"interstrial": "/21753324030,22722602880/com.homeworkout.weightlose_Full",
+		"fb_banner": "YOUR_PLACEMENT_ID",
+		"fb_interstrial": "YOUR_PLACEMENT_ID",
+		"gl_native_key": "/21753324030,22722602880/com.homeworkout.weightlose_Native",
+		"native": "YOUR_PLACEMENT_ID",
+		"unity_id": "123",
+		"version": "1.0",
+		"start_app": "123",
+		"open_ads": "/21753324030,22722602880/com.homeworkout.weightlose_Appopen",
+		"more_app_id": "461",
+		"firebase_key": "android.test.purchased",
+		"quereka_url": "https://948.win.qureka.com"
+	}
+}

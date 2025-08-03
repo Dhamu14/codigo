@@ -1,0 +1,20 @@
+{
+	"status": "1",
+	"message": "Success!",
+	"ads": {
+		"g_app_id": "",
+		"ads_status": "0",
+		"banner": "/22663180703/Video_Screen_Mirroring_Dharmesh_BANNER",
+		"interstrial": "/22663180703/Video_Screen_Mirroring_Dharmesh_INTERSTITIAL",
+		"fb_banner": "YOUR_PLACEMENT_ID",
+		"fb_interstrial": "YOUR_PLACEMENT_ID",
+		"gl_native_key": "/22663180703/Video_Screen_Mirroring_Dharmesh_NATIVE",
+		"native": "YOUR_PLACEMENT_ID",
+		"unity_id": "123",
+		"version": "1.0",
+		"start_app": "123",
+		"open_ads": "/22663180703/Video_Screen_Mirroring_Dharmesh_APPOPEN",
+		"more_app_id": "00",
+		"firebase_key": "android.test.purchased"
+	}
+}

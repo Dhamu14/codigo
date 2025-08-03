@@ -1,0 +1,56 @@
+{
+  "status": "1",
+  "message": "Success!",  
+  "ads_status": "1",
+  "version": "1",
+  "isgoogle":"1",
+  "isfacebook":"0",
+  "isunity":"0",
+  "isstartapp":"1",
+  "isqureka": "1",
+  
+  "interstatial_scenario": "15432",
+  "appopen_scenario": "14532",
+  
+  "google_app_id": "ca-app-pub-3940256099942544~3347511713",
+  "google_banner": "ca-app-pub-3940256099942544/6300978111",  
+  "google_interstrial": "ca-app-pub-3940256099942544/1033173712DDD",
+  "google_native": "ca-app-pub-3940256099942544/2247696110",
+  "google_app_open": "ca-app-pub-3940256099942544/3419835294",
+  
+  "gl_bn_sts": "1",
+  "gl_in_sts": "1",
+  "gl_nt_sts": "1",
+  "gl_ao_sts": "1",
+  
+  "fb_banner": "YOUR_PLACEMENT_ID",
+  "fb_interstrial": "YOUR_PLACEMENT_ID",  
+  "fb_native": "YOUR_PLACEMENT_ID",
+  
+  "fb_bn_sts": "0",
+  "fb_in_sts": "0",
+  "fb_nt_sts": "0",
+  
+  "unity_banner": "123",
+  "unity_interstrial": "123",
+  "unity_native": "123",
+  
+  "un_bn_sts": "0",
+  "un_in_sts": "0",
+  "un_nt_sts": "0",
+  
+  "start_appid": "166897737",
+  "start_adid": "201440609",
+  
+  "sta_bn_sts": "0",
+  "sta_in_sts": "1",
+  "sta_nt_sts": "0",
+  "sta_ao_sts": "0",
+  
+  "qureka_link": "https://948.win.qureka.com/intro/question",
+  
+  "qur_bn_sts": "0",
+  "qur_in_sts": "1",
+  "qur_nt_sts": "0"
+  
+}

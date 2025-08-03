@@ -1,0 +1,51 @@
+{
+  
+   "ads_mode":"0",
+   "click": "1",
+   "qurekaclick": "1",
+   "clickback": "2",
+   "isBackInter":"0",
+
+    "ad_banner": "1",
+    "ad_native": "1",
+    "ad_native_med": "1",
+    "ad_inter": "1",
+    "ad_inter_back": "1",
+    "appopen": "1",
+	"admobads_mode":"0",
+  
+    "fb_banner": "1",
+    "fb_native_banner": "1",
+    "fb_native": "1",
+    "fb_inter": "1",
+    "fb_inter_back": "1",
+  
+    "ad_bannermax": "1",
+    "maxint": "1",
+    "maxint_back": "1",
+    "maxnat": "1",
+    "maxnatsmall": "1",
+    
+    "qureka": "off",
+    "qureka_back": "off",
+    "adsurl": "1",
+    "adsurl_back": "1",
+	"qureka_nat_on": "off",
+	
+	"vidlink": "off",
+	"vid_one": "1",
+	"vid_two": "1",
+	"vid_three": "1",
+	"vid_four": "1",
+	"vid_five": "1",
+	"vid_six": "1",
+	"vid_seven": "1",
+	"vid_eight": "1",
+	"vid_nine": "1",
+	"vid_ten": "1",
+	   
+	
+	"policy": "https://varuntechnoapp.blogspot.com/2024/07/varuntechno.html",
+	"feedback": "0"
+
+}

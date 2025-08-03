@@ -1,0 +1,34 @@
+{ 
+	"vpnlist": [
+		{
+			"name": "us",
+			"server_name": "https://codigo.co.in/app/vpn/us.ovpn",
+			"user_name": "sshocean-codigo",
+			"password": "codigo123"
+		},
+		{
+			"name": "au",
+			"server_name": "https://codigo.co.in/app/vpn/au.ovpn",
+			"user_name": "sshocean-codigo",
+			"password": "codigo123"
+		},
+		{
+			"name": "uk",
+			"server_name": "https://codigo.co.in/app/vpn/uk.ovpn",
+			"user_name": "sshocean-codigo",
+			"password": "codigo123"
+		},
+		{
+			"name": "ca",
+			"server_name": "https://codigo.co.in/app/vpn/ca.ovpn",
+			"user_name": "sshocean-codigo",
+			"password": "codigo123"
+		},
+		{
+			"name": "sg",
+			"server_name": "https://codigo.co.in/app/vpn/sg.ovpn",
+			"user_name": "sshocean-codigo",
+			"password": "codigo123"
+		}
+	]
+}

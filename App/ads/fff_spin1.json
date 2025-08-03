@@ -1,0 +1,47 @@
+{
+   "ads_mode":"1",
+   "click": "1",
+   "qurekaclick": "1",
+   "clickback": "1",
+   "isBackInter":"1",
+
+    "ad_banner": "/6499/example/banner",
+    "ad_native": "/6499/example/native",
+    "ad_native_med": "/6499/example/native",
+    "ad_inter": "1",
+    "ad_inter_back": "1",
+    "appopen": "1",
+	"admobads_mode":"2",
+  
+    "fb_banner": "1",
+    "fb_native_banner": "1",
+    "fb_native": "1",
+    "fb_inter": "1",
+    "fb_inter_back": "1",
+  
+    "ad_bannermax": "6ab615f293825f11",
+    "maxint": "1",
+    "maxint_back": "1",
+    "maxnat": "f8212c0b402e4f52",
+    "maxnatsmall": "95fbcce835484afb",
+    
+    "qureka": "on",
+    "qureka_back": "on",
+    "adsurl": "https://12.mark.qureka.com/intro/question",
+    "adsurl_back": "https://12.mark.qureka.com/intro/question",
+	
+	"vidlink": "off",
+	"vid_one": "1",
+	"vid_two": "1",
+	"vid_three": "1",
+	"vid_four": "1",
+	"vid_five": "1",
+	"vid_six": "1",
+	"vid_seven": "1",
+	"vid_eight": "1",
+	"vid_nine": "1",
+	"vid_ten": "1",
+	
+	"feedback": "0"
+
+}

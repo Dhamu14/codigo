@@ -1,0 +1,25 @@
+{
+    "watch.shortvids.winprize": [
+        {
+            "show_ads": "1",
+            "forw_ad": "3",
+            "splesh_ads": "0",
+            "fb_b": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID",
+            "fb_i": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID",
+            "fb_is": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID",
+            "fb_n": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID",
+            "fb_ns": "IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID",
+            "fb_mr": "1",
+            "fb_rew": "1",
+            "admob_i": "1",
+            "admob_b": "1",
+            "admob_n": "1",
+            "admob_ao": "1",
+            "max_int": "1",
+            "max_nat": "1",
+            "max_natban": "1",
+            "max_ban": "1",
+            "game_ads": "1"
+        }
+    ]
+}
